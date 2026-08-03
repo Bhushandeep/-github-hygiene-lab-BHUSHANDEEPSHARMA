@@ -1,4 +1,4 @@
-# Cleaned up by: BHUSHAN DEEP SHARMA
+"""Expense tracker: loads expense rows from CSV and produces a tax-inclusive report."""
 import os
 import sys
 import json
