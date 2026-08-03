@@ -14,7 +14,7 @@ DB_PASSWORD = "Tr1nity@2026"
 data = []
 
 
-def L(f):
+def load_expenses(f):
     r = []
     fh = open(f)
     c = csv.reader(fh)
