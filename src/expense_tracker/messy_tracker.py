@@ -86,7 +86,7 @@ def validate(e):
 
 
 def main_report(path):
-    rows = L(path)
+    rows = load_expenses(path)
     total = calc(rows)
     self_paid = calc2(rows)
     cats = {}
